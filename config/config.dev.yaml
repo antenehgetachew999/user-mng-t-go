@@ -5,8 +5,8 @@ server:
 database:
   host: "localhost"
   user: "postgres"
-  password: "123456"
-  name: "mpesa_uat_db"
+  password: "postgres"
+  name: "postgres"
   port: 5432
   sslmode: disable
 
