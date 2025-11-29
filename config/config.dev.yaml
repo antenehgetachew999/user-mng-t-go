@@ -1,0 +1,14 @@
+server:
+  port: "8080"
+  shutdown_timeout_seconds: 10
+
+database:
+  host: "localhost"
+  user: "postgres"
+  password: "123456"
+  name: "mpesa_uat_db"
+  port: 5432
+  sslmode: disable
+
+app:
+  env: "development"
